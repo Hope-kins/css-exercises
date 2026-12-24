@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+.all,
+.own {
+    font-size: 28px;
+    font-family: Helvetica, Times 'Times New Roman', sans-serif;
+}
+.all {
+    color: white;
+    background-color: black;
+}
+.own {
+    background-color: yellow;
+}
